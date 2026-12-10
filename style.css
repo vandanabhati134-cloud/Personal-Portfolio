@@ -214,7 +214,7 @@ header {
 .button {
     display: flex;
     flex-wrap: wrap;
-    gap: 12px;
+    gap: 25px;
     animation: fadeUp .8s var(--ease) 1.35s backwards;
 }
 
@@ -256,7 +256,7 @@ header {
 
 .icon {
     display: flex;
-    gap: 10px;
+    gap: 30px;
     margin-top: 28px;
     animation: fadeUp .8s var(--ease) 1.5s backwards;
 }
@@ -572,6 +572,7 @@ header {
     padding: var(--section-y) var(--side);
 }
 
+
 .skills::before {
     content: "";
     position: absolute;
@@ -589,7 +590,7 @@ header {
     color: rgba(255, 255, 255, .72);
     font-size: 1.1rem;
 }
-
+/* .card-top,.i,h4,p{ align-items: center;} */
 .cards {
     position: relative;
     display: grid;
@@ -604,6 +605,7 @@ header {
     border-radius: 24px 24px 24px 6px;
     padding: 26px;
     transition: transform .35s var(--ease), border-color .3s, background .3s;
+    height: 90%;
 }
 
 .card:hover {
@@ -635,11 +637,13 @@ header {
     font-size: 1.3rem;
     line-height: 1.2;
     color: #fff;
+    
 }
 
-.card-top .level p {
+.card-top .level p  {
     font-size: .9rem;
     color: rgba(255, 255, 255, .65);
+    align-items: center;
 }
 
 .card-bottom {
@@ -673,6 +677,7 @@ header {
 }
 
 /* ============ ASSIGNMENTS ============ */
+
 .Assignment {
     padding: var(--section-y) var(--side);
 }
@@ -1008,21 +1013,6 @@ form textarea:user-invalid {
     transform: translateY(-3px);
     box-shadow: 0 12px 24px -10px rgba(30, 64, 216, .6);
 }
-footer {
-    background-color: #101d4d;
-    color: white;
-    text-align: center;
-    padding: 35px;
-    border-top: 3px solid #3457e8;
-}
-
-footer h2 {
-    font-size: 22px;
-}
-
-footer p {
-    font-size: 16px;
-}
 
 @keyframes float {
     50% {
@@ -1140,3 +1130,54 @@ footer p {
         scroll-behavior: auto !important;
     }
 }
+
+footer { background: var(--ink);
+     color: rgba(255, 255, 255, .8);
+      text-align: center; padding: 36px 24px;
+       font-size: .95rem; }
+footer p + p { margin-top: 4px;
+     color: rgba(255, 255, 255, .55);}
+/* ============ ASSIGNMENT CARDS: GRID + EQUAL HEIGHT (cards 1-16) ============ */
+.assignment-card {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+    align-items: stretch;
+}
+
+.assignment-card>.assignment-cards {
+    min-width: 0;
+    display: flex;
+}
+
+.assignment-card>.assignment-cards>a {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    color: inherit;
+}
+
+.assignment-card .assignment-bottom {
+    flex: 1;
+}
+
+@media (max-width: 960px) {
+    .assignment-card {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .assignment-card {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ============ ASSIGNMENT CARD COLOUR ORDER ============
+   Colours repeat in this fixed order on every card:
+   1 Cobalt -> 2 Turquoise -> 3 Marigold -> 4 Ink -> back to 1 ...
+   (.t1-.t6 only choose the icon; .c1-.c4 choose the colour) */
+.assignment-top.c1 { --c: var(--cobalt);    --ic: var(--cobalt); }
+.assignment-top.c2 { --c: var(--turquoise); --ic: var(--turquoise); }
+.assignment-top.c3 { --c: var(--marigold);  --ic: var(--ink); }
+.assignment-top.c4 { --c: var(--ink);       --ic: var(--ink); }
