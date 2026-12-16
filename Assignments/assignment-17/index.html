@@ -1,0 +1,206 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0px;
+            padding: 0px;
+            font-family: 'Calibri';
+        }
+
+        input {
+            accent-color: orange;
+        }
+
+        body {
+            background-color: #F5EFE6;
+        }
+
+        .container {
+            width: 100%;
+            height: 100vh;
+            background-color: #F5EFE6;
+        }
+
+        .header {
+            width: 100%;
+            height: auto;
+            text-align: center; 
+            color: #6b4438;
+            padding: 15px;
+        }
+
+        .main {
+            width: 100%;
+            height: 90%;
+            background-color: #F5EFE6;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .box {
+            width: 300px;
+            height: 100px;
+            background-color: #FFFDF8;
+            border-radius: 10px;
+            transition: 0.3s;
+        }
+
+        .box:hover {
+            transform: translateY(-5px);
+        }
+
+        .box .img-box {
+            width: 100%;
+            height: 180px;
+            background: url('pasta.png');
+            background-size: cover;
+            background-position: center;
+            border-radius: 10px 10px 0 0;
+        }
+
+        .box .content {
+            padding: 15px;
+            background-color: #FFFDF8;
+            box-shadow: 1px 1px 3px #E3D5C7,
+                       -1px -1px 3px #E3D5C7;
+            border: 1px solid #D8C4B2;
+            border-radius: 0 0 10px 10px;
+        }
+
+        .box .content h2 {
+            padding: 0 0 5px 0;
+            color: #6B4438;
+        }
+
+        p {
+            padding: 2px 0 2px 0;
+            color: #65534A;
+        }
+
+        ul {
+            list-style-type: none;
+            padding-left: 15px;
+        }
+
+        ul li {
+            padding: 5px;
+            border-bottom: 1px dashed #C9AD99;
+            color: #514139;
+        }
+
+        input:checked + span {
+            text-decoration: line-through;
+            color: #A69A91;
+        }
+
+        span {
+            padding-left: 10px;
+        }
+
+        /* Steps Design */
+
+        .steps-title {
+            font-weight: bold;
+            margin-top: 15px;
+            margin-bottom: 12px;
+            color: #514139;
+        }
+
+        .steps-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            counter-reset: step-counter;
+        }
+
+        .steps-list li {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+            margin-bottom: 12px;
+            padding: 0;
+            border: none;
+            color: #514139;
+            counter-increment: step-counter;
+        }
+
+        
+.steps-list li::before {
+    content: counter(step-counter);
+    width: 32px;
+    height: 32px;
+    min-width: 32px;
+    background-color: #F28C28;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="header">
+            <h1>Advertisement</h1>
+        </div>
+
+        <div class="main">
+
+            <div class="box">
+
+                <div class="img-box"></div>
+
+                <div class="content">
+
+                    <div class="Item-title">
+
+                        <h2>Vegetable Pasta</h2>
+
+                        <p>Serve 2 - Meal</p>
+
+                        <p style="font-weight: bold;">Ingredients</p>
+
+                        <ul>
+                            <li><input type="checkbox"><span>2 Bowl Pasta</span></li>
+                            <li><input type="checkbox"><span>Chopped Vegetable</span></li>
+                            <li><input type="checkbox"><span>2 tspn Olive Oil</span></li>
+                            <li><input type="checkbox"><span>Salt & pepper</span></li>
+                        </ul>
+
+                        <p class="steps-title">Steps</p>
+
+                        <ol class="steps-list">
+                            <li>Boil the pasta until it's tender.</li>
+                            <li>Saute the chopped vegetables.</li>
+                            <li>Mix pasta with veggies and sprinkle salt and pepper.</li>
+                        </ol>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>

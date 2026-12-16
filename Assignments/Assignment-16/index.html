@@ -1,0 +1,203 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Tech Fest 2026</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+
+        /* Main Background */
+
+        .main {
+            width: 100%;
+            min-height: 100vh;
+            background: linear-gradient(120deg, #2869e8, #5362df,#7850c8,#a05cc5);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 30px 20px;
+            position: relative;
+            overflow: hidden;
+        }
+        /* Left Circle */
+        .left-circle {
+            width: 350px;
+            height: 350px;
+            background: rgba(255,255,255,0.08);
+            border-radius: 50%;
+            position: absolute;
+            left: -100px;
+            top: -100px;
+        }
+            
+        /* Right Circle */
+
+        .right-circle {
+            width: 400px;
+            height: 400px;
+            background: rgba(255,255,255,0.07);
+            border-radius: 50%;
+            position: absolute;
+            bottom: -180px;
+            right: -100px;
+        }
+            
+        /* Text Section */
+
+        .text {
+            position: relative;
+            z-index: 1;
+            width: 100%;
+        }
+
+        .top-text {
+            color: #d7e3e9;
+            font-size: 13px;
+            font-weight: 500;
+            letter-spacing: 5px;
+            margin-bottom: 8px;
+        }
+
+        h1 {
+            font-size: clamp(42px, 7vw, 82px);
+            font-weight: 800;
+            color: #b5e3a0;
+            line-height: 1.2;
+            margin-bottom: 12px;
+        }
+
+        .small-text {
+            color: #e4e4f2;
+            font-size: 16px;
+            margin-bottom: 25px;
+        }
+
+        /* Time Boxes */
+
+        .time-row {
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+            margin-bottom: 28px;
+        }
+
+        .time-box {
+            width: 85px;
+            height: 85px;
+            background: rgba(255,255,255,0.13);
+            border: 1px solid rgba(255,255,255,0.10);
+            border-radius: 16px;
+            flex-direction: column;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            backdrop-filter: blur(10px);
+        }
+        .time-box h2 {
+            color: #d7eddd;
+            font-size: 27px;
+            font-weight: 600;
+        }
+
+        .time-box span {
+            color: #d4d9e9;
+            font-size: 9px;
+            letter-spacing: 1px;
+        }
+        /* Bottom Boxes */
+
+        .bottom-row {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .bottom-box {
+            background: #b4e5df;
+            color: #354d65;
+            padding: 10px 16px;
+            border-radius: 30px;
+            font-size: 12px;
+            font-weight: 600;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <section class="main">
+        <div class="left-circle"></div>
+        <div class="right-circle"></div>
+        <div class="text">
+            <p class="top-text">ANNUAL EVENT</p>
+            <h1>Tech Fest 2026</h1>
+            <p class="small-text">Coding, Design & Creativity</p>
+
+            
+            <div class="time-row">
+                <div class="time-box">
+                    <h2>12</h2>
+                    <span>DAYS</span>
+                </div>
+
+                <div class="time-box">
+                    <h2>09</h2>
+                    <span>HOURS</span>
+                </div>
+                    
+
+                <div class="time-box">
+                    <h2>45</h2>
+                    <span>MINUTES</span>
+                </div>
+
+            </div>
+
+            <div class="bottom-row">
+                <div class="bottom-box">
+                    12 DEC 2026
+                </div>
+                <div class="bottom-box">
+                    9:45 AM
+                </div>
+           
+                <div class="bottom-box">
+                    Main Auditorium
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</body>
+
+</html>
+
+
+
+
+
+
+            
